@@ -121,12 +121,6 @@ section h2{font-size:1.9rem;margin:0 0 12px}
 .brand-section{margin-bottom:44px}
 .brand-section:last-child{margin-bottom:0}
 .brand-section h3{font-size:.95rem;text-transform:uppercase;letter-spacing:.1em;color:var(--pine-dark);border-bottom:2px solid var(--line);padding-bottom:12px;margin:0 0 18px}
-.brand-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.brand-card{display:block;border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff;color:var(--ink)}
-.brand-card:hover{border-color:var(--pine);text-decoration:none}
-.brand-card .name{font-weight:700;display:flex;align-items:center;gap:6px}
-.brand-card .name svg{width:13px;height:13px;color:var(--moss);flex-shrink:0}
-.brand-card .line{color:var(--gray);font-size:.9rem;margin-top:4px;line-height:1.45}
 
 /* editorial: asymmetric feature section */
 .editorial{padding:80px 0}
